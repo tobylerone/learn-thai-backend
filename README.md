@@ -1,8 +1,5 @@
 # Simple FastAPI (development)
 
-This is a minimal FastAPI project converted from Django REST.
-
-
 Quick start (build and run with Docker):
 
 ```bash
