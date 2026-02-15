@@ -1,0 +1,136 @@
+{
+  "stories": [
+    {
+      "uid": "9f1b2c6e-3a8a-4c2f-9d2b-1a5f0e4b6c2d",
+      "title": {
+        "thai": "แมวสีดำและเพื่อน",
+        "transliteration": "Maew See Dam Lae Phuean",
+        "english": "The Black Cat and a Friend"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "แมวสีดำกินปลา",
+          "sentence_transliteration": "Maew see dam gin bplaa",
+          "sentence_english_full": "The black cat eats fish.",
+          "word_by_word": [
+            {"thai": "แมว", "transliteration": "maew", "english": "cat"},
+            {"thai": "สีดำ", "transliteration": "see dam", "english": "black"},
+            {"thai": "กิน", "transliteration": "gin", "english": "eat"},
+            {"thai": "ปลา", "transliteration": "bplaa", "english": "fish"}
+          ]
+        },
+        {
+          "sentence_thai": "เขามีความสุขมาก",
+          "sentence_transliteration": "Khao mee khwaam-suk maak",
+          "sentence_english_full": "He is very happy.",
+          "word_by_word": [
+            {"thai": "เขา", "transliteration": "khao", "english": "he/it"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "ความสุข", "transliteration": "khwaam-suk", "english": "happy/happiness"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        },
+        {
+          "sentence_thai": "แมวเห็นนกสีฟ้า",
+          "sentence_transliteration": "Maew hen nok see faa",
+          "sentence_english_full": "The cat sees a blue bird.",
+          "word_by_word": [
+            {"thai": "แมว", "transliteration": "maew", "english": "cat"},
+            {"thai": "เห็น", "transliteration": "hen", "english": "see/sees"},
+            {"thai": "นก", "transliteration": "nok", "english": "bird"},
+            {"thai": "สีฟ้า", "transliteration": "see faa", "english": "blue"}
+          ]
+        },
+        {
+          "sentence_thai": "นกบินไปที่ต้นไม้",
+          "sentence_transliteration": "Nok bin bpai thee ton-mai",
+          "sentence_english_full": "The bird flies to the tree.",
+          "word_by_word": [
+            {"thai": "นก", "transliteration": "nok", "english": "bird"},
+            {"thai": "บิน", "transliteration": "bin", "english": "fly"},
+            {"thai": "ไป", "transliteration": "bpai", "english": "to/go"},
+            {"thai": "ที่", "transliteration": "thee", "english": "at/the"},
+            {"thai": "ต้นไม้", "transliteration": "ton-mai", "english": "tree"}
+          ]
+        },
+        {
+          "sentence_thai": "พวกเขานอนใต้ต้นไม้",
+          "sentence_transliteration": "Phuak-khao norn dtai ton-mai",
+          "sentence_english_full": "They sleep under the tree.",
+          "word_by_word": [
+            {"thai": "พวกเรา", "transliteration": "phuak-khao", "english": "they"},
+            {"thai": "นอน", "transliteration": "norn", "english": "sleep"},
+            {"thai": "ใต้", "transliteration": "dtai", "english": "under"},
+            {"thai": "ต้นไม้", "transliteration": "ton-mai", "english": "tree"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "b6d4e2f3-7c9a-4a1b-8f2c-3d9e6a1b2c4f",
+      "title": {
+        "thai": "ไปตลาด",
+        "transliteration": "Bpai Dta-laat",
+        "english": "Going to the Market"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "แม่เดินไปตลาด",
+          "sentence_transliteration": "Mae dern bpai dta-laat",
+          "sentence_english_full": "Mother walks to the market.",
+          "word_by_word": [
+            {"thai": "แม่", "transliteration": "mae", "english": "mother"},
+            {"thai": "เดิน", "transliteration": "dern", "english": "walk"},
+            {"thai": "ไป", "transliteration": "bpai", "english": "to/go"},
+            {"thai": "ตลาด", "transliteration": "dta-laat", "english": "market"}
+          ]
+        },
+        {
+          "sentence_thai": "เขาซื้อส้มห้าลูก",
+          "sentence_transliteration": "Khao sue som haa look",
+          "sentence_english_full": "She buys five oranges.",
+          "word_by_word": [
+            {"thai": "เขา", "transliteration": "khao", "english": "she/he"},
+            {"thai": "ซื้อ", "transliteration": "sue", "english": "buy/buys"},
+            {"thai": "ส้ม", "transliteration": "som", "english": "orange"},
+            {"thai": "ห้า", "transliteration": "haa", "english": "five"},
+            {"thai": "ลูก", "transliteration": "look", "english": "classifier for fruit/round objects"}
+          ]
+        },
+        {
+          "sentence_thai": "ส้มรสชาติหวานมาก",
+          "sentence_transliteration": "Som rot-chaat waan maak",
+          "sentence_english_full": "The oranges taste very sweet.",
+          "word_by_word": [
+            {"thai": "ส้ม", "transliteration": "som", "english": "orange"},
+            {"thai": "รสชาติ", "transliteration": "rot-chaat", "english": "taste"},
+            {"thai": "หวาน", "transliteration": "waan", "english": "sweet"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        },
+        {
+          "sentence_thai": "น้องชายชอบกินส้ม",
+          "sentence_transliteration": "Nong-chaai chop gin som",
+          "sentence_english_full": "Little brother likes to eat oranges.",
+          "word_by_word": [
+            {"thai": "น้องชาย", "transliteration": "nong-chaai", "english": "little brother"},
+            {"thai": "ชอบ", "transliteration": "chop", "english": "like"},
+            {"thai": "กิน", "transliteration": "gin", "english": "eat"},
+            {"thai": "ส้ม", "transliteration": "som", "english": "orange"}
+          ]
+        },
+        {
+          "sentence_thai": "เรากินส้มด้วยกัน",
+          "sentence_transliteration": "Rao gin som duay-gan",
+          "sentence_english_full": "We eat oranges together.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "กิน", "transliteration": "gin", "english": "eat"},
+            {"thai": "ส้ม", "transliteration": "som", "english": "orange"},
+            {"thai": "ด้วยกัน", "transliteration": "duay-gan", "english": "together"}
+          ]
+        }
+      ]
+    }
+  ]
+}
