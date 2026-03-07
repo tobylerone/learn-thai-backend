@@ -1,4 +1,5 @@
 from fastapi import FastAPI, HTTPException
+from starlette.middleware.cors import CORSMiddleware
 from pathlib import Path
 from pydantic import BaseModel
 from typing import List, Optional
@@ -6,6 +7,15 @@ import json
 import os
 
 app = FastAPI(title="Learn Thai API")
+
+# Enable CORS for frontend access (development-friendly defaults)
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"], # Add obligatory cors header to allow frontend access from any origin for now
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 
 def load_stories():
