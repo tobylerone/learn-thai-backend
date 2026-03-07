@@ -132,5 +132,740 @@
         }
       ]
     }
+    {
+      "uid": "a1b2c3d4-e5f6-4789-a0b1-c2d3e4f5g6h7",
+      "title": {
+        "thai": "วันฝนตก",
+        "transliteration": "Wan fon dtok",
+        "english": "A Rainy Day"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "วันนี้ฝนตกหนัก",
+          "sentence_transliteration": "Wan-nee fon dtok nak",
+          "sentence_english_full": "Today it is raining heavily.",
+          "word_by_word": [
+            {"thai": "วันนี้", "transliteration": "wan-nee", "english": "today"},
+            {"thai": "ฝนตก", "transliteration": "fon dtok", "english": "rain/raining"},
+            {"thai": "หนัก", "transliteration": "nak", "english": "heavy/heavily"}
+          ]
+        },
+        {
+          "sentence_thai": "ท้องฟ้าเป็นสีเทา",
+          "sentence_transliteration": "Thong-faa bpen see thao",
+          "sentence_english_full": "The sky is gray.",
+          "word_by_word": [
+            {"thai": "ท้องฟ้า", "transliteration": "thong-faa", "english": "sky"},
+            {"thai": "เป็น", "transliteration": "bpen", "english": "is/am/are"},
+            {"thai": "สีเทา", "transliteration": "see thao", "english": "gray"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันอยู่ในบ้าน",
+          "sentence_transliteration": "Chan yoo nai baan",
+          "sentence_english_full": "I am inside the house.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "อยู่", "transliteration": "yoo", "english": "to be at/stay"},
+            {"thai": "ใน", "transliteration": "nai", "english": "in"},
+            {"thai": "บ้าน", "transliteration": "baan", "english": "house"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันดื่มชาร้อน",
+          "sentence_transliteration": "Chan duem chaa rorn",
+          "sentence_english_full": "I drink hot tea.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ดื่ม", "transliteration": "duem", "english": "drink"},
+            {"thai": "ชา", "transliteration": "chaa", "english": "tea"},
+            {"thai": "ร้อน", "transliteration": "rorn", "english": "hot"}
+          ]
+        },
+        {
+          "sentence_thai": "ชามีรสชาติดี",
+          "sentence_transliteration": "Chaa mee rot-chaat dee",
+          "sentence_english_full": "The tea tastes good.",
+          "word_by_word": [
+            {"thai": "ชา", "transliteration": "chaa", "english": "tea"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "รสชาติ", "transliteration": "rot-chaat", "english": "taste"},
+            {"thai": "ดี", "transliteration": "dee", "english": "good"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันฟังเสียงฝน",
+          "sentence_transliteration": "Chan fang siang fon",
+          "sentence_english_full": "I listen to the sound of rain.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ฟัง", "transliteration": "fang", "english": "listen"},
+            {"thai": "เสียง", "transliteration": "siang", "english": "sound"},
+            {"thai": "ฝน", "transliteration": "fon", "english": "rain"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "f8e7d6c5-b4a3-4210-9z8y-7x6w5v4u3t2s",
+      "title": {
+        "thai": "ไปโรงเรียน",
+        "transliteration": "Bpai rohng-rian",
+        "english": "Going to School"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "พระอาทิตย์ขึ้นแล้ว",
+          "sentence_transliteration": "Phra-aa-thit khuen laew",
+          "sentence_english_full": "The sun has risen.",
+          "word_by_word": [
+            {"thai": "พระอาทิตย์", "transliteration": "phra-aa-thit", "english": "sun"},
+            {"thai": "ขึ้น", "transliteration": "khuen", "english": "rise/up"},
+            {"thai": "แล้ว", "transliteration": "laew", "english": "already/past marker"}
+          ]
+        },
+        {
+          "sentence_thai": "ตื่นนอนตอนเช้า",
+          "sentence_transliteration": "Tuen-norn dton chao",
+          "sentence_english_full": "Wake up in the morning.",
+          "word_by_word": [
+            {"thai": "ตื่นนอน", "transliteration": "tuen-norn", "english": "wake up"},
+            {"thai": "ตอน", "transliteration": "dton", "english": "at/time of"},
+            {"thai": "เช้า", "transliteration": "chao", "english": "morning"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันล้างหน้าและแปรงฟัน",
+          "sentence_transliteration": "Chan laang-naa lae bpraeng-fan",
+          "sentence_english_full": "I wash my face and brush my teeth.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ล้างหน้า", "transliteration": "laang-naa", "english": "wash face"},
+            {"thai": "และ", "transliteration": "lae", "english": "and"},
+            {"thai": "แปรงฟัน", "transliteration": "bpraeng-fan", "english": "brush teeth"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันใส่ชุดนักเรียน",
+          "sentence_transliteration": "Chan sai chut nak-rian",
+          "sentence_english_full": "I wear my school uniform.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ใส่", "transliteration": "sai", "english": "wear/put on"},
+            {"thai": "ชุดนักเรียน", "transliteration": "chut nak-rian", "english": "school uniform"}
+          ]
+        },
+        {
+          "sentence_thai": "โรงเรียนอยู่ไม่ไกล",
+          "sentence_transliteration": "Rohng-rian yoo mai glai",
+          "sentence_english_full": "The school is not far.",
+          "word_by_word": [
+            {"thai": "โรงเรียน", "transliteration": "rohng-rian", "english": "school"},
+            {"thai": "อยู่", "transliteration": "yoo", "english": "located/is"},
+            {"thai": "ไม่", "transliteration": "mai", "english": "not"},
+            {"thai": "ไกล", "transliteration": "glai", "english": "far"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันเจอเพื่อนมากมาย",
+          "sentence_transliteration": "Chan jer phuean maak-maai",
+          "sentence_english_full": "I meet many friends.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "เจอ", "transliteration": "jer", "english": "meet/find"},
+            {"thai": "เพื่อน", "transliteration": "phuean", "english": "friend"},
+            {"thai": "มากมาย", "transliteration": "maak-maai", "english": "many/lots"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "11223344-5566-7788-9900-aabbccddeeff",
+      "title": {
+        "thai": "ดอกไม้ในสวน",
+        "transliteration": "Dok-mai nai suan",
+        "english": "Flowers in the Garden"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "บ้านของฉันมีสวนเล็กๆ",
+          "sentence_transliteration": "Baan khong chan mee suan lek-lek",
+          "sentence_english_full": "My house has a small garden.",
+          "word_by_word": [
+            {"thai": "บ้าน", "transliteration": "baan", "english": "house"},
+            {"thai": "ของฉัน", "transliteration": "khong chan", "english": "my"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "สวน", "transliteration": "suan", "english": "garden"},
+            {"thai": "เล็กๆ", "transliteration": "lek-lek", "english": "small"}
+          ]
+        },
+        {
+          "sentence_thai": "มีดอกกุหลาบสีแดง",
+          "sentence_transliteration": "Mee dok-gu-laap see daeng",
+          "sentence_english_full": "There are red roses.",
+          "word_by_word": [
+            {"thai": "มี", "transliteration": "mee", "english": "there is/are"},
+            {"thai": "ดอกกุหลาบ", "transliteration": "dok-gu-laap", "english": "rose"},
+            {"thai": "สีแดง", "transliteration": "see daeng", "english": "red"}
+          ]
+        },
+        {
+          "sentence_thai": "ดอกไม้มีกลิ่นหอม",
+          "sentence_transliteration": "Dok-mai mee glin horm",
+          "sentence_english_full": "The flowers smell good.",
+          "word_by_word": [
+            {"thai": "ดอกไม้", "transliteration": "dok-mai", "english": "flower"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "กลิ่น", "transliteration": "glin", "english": "smell"},
+            {"thai": "หอม", "transliteration": "horm", "english": "fragrant/good smell"}
+          ]
+        },
+        {
+          "sentence_thai": "คุณแม่รดน้ำทุกวัน",
+          "sentence_transliteration": "Khun-mae rot-naam thuk wan",
+          "sentence_english_full": "Mother waters them every day.",
+          "word_by_word": [
+            {"thai": "คุณแม่", "transliteration": "khun-mae", "english": "mother"},
+            {"thai": "รดน้ำ", "transliteration": "rot-naam", "english": "water (plants)"},
+            {"thai": "ทุกวัน", "transliteration": "thuk wan", "english": "every day"}
+          ]
+        },
+        {
+          "sentence_thai": "ผีเสื้อบินมาเกาะ",
+          "sentence_transliteration": "Phee-suea bin maa gor",
+          "sentence_english_full": "Butterflies fly to land on them.",
+          "word_by_word": [
+            {"thai": "ผีเสื้อ", "transliteration": "phee-suea", "english": "butterfly"},
+            {"thai": "บิน", "transliteration": "bin", "english": "fly"},
+            {"thai": "มา", "transliteration": "maa", "english": "come"},
+            {"thai": "เกาะ", "transliteration": "gor", "english": "perch/land on"}
+          ]
+        },
+        {
+          "sentence_thai": "สวนนี้สวยงามมาก",
+          "sentence_transliteration": "Suan nee suay-ngaam maak",
+          "sentence_english_full": "This garden is very beautiful.",
+          "word_by_word": [
+            {"thai": "สวน", "transliteration": "suan", "english": "garden"},
+            {"thai": "นี้", "transliteration": "nee", "english": "this"},
+            {"thai": "สวยงาม", "transliteration": "suay-ngaam", "english": "beautiful"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "22334455-6677-8899-00aa-bbccddeeff11",
+      "title": {
+        "thai": "ทะเลสีฟ้า",
+        "transliteration": "Tha-lay see faa",
+        "english": "The Blue Sea"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "เราไปเที่ยวทะเล",
+          "sentence_transliteration": "Rao bpai thiao tha-lay",
+          "sentence_english_full": "We go to the sea.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "ไปเที่ยว", "transliteration": "bpai thiao", "english": "go travel"},
+            {"thai": "ทะเล", "transliteration": "tha-lay", "english": "sea"}
+          ]
+        },
+        {
+          "sentence_thai": "น้ำทะเลใสและเย็น",
+          "sentence_transliteration": "Naam tha-lay sai lae yen",
+          "sentence_english_full": "The sea water is clear and cold.",
+          "word_by_word": [
+            {"thai": "น้ำทะเล", "transliteration": "naam tha-lay", "english": "sea water"},
+            {"thai": "ใส", "transliteration": "sai", "english": "clear"},
+            {"thai": "และ", "transliteration": "lae", "english": "and"},
+            {"thai": "เย็น", "transliteration": "yen", "english": "cold/cool"}
+          ]
+        },
+        {
+          "sentence_thai": "เด็กๆ เล่นทราย",
+          "sentence_transliteration": "Dek-dek len saai",
+          "sentence_english_full": "The children play in the sand.",
+          "word_by_word": [
+            {"thai": "เด็กๆ", "transliteration": "dek-dek", "english": "children"},
+            {"thai": "เล่น", "transliteration": "len", "english": "play"},
+            {"thai": "ทราย", "transliteration": "saai", "english": "sand"}
+          ]
+        },
+        {
+          "sentence_thai": "พ่อว่ายน้ำในทะเล",
+          "sentence_transliteration": "Phor waay-naam nai tha-lay",
+          "sentence_english_full": "Father swims in the sea.",
+          "word_by_word": [
+            {"thai": "พ่อ", "transliteration": "phor", "english": "father"},
+            {"thai": "ว่ายน้ำ", "transliteration": "waay-naam", "english": "swim"},
+            {"thai": "ใน", "transliteration": "nai", "english": "in"},
+            {"thai": "ทะเล", "transliteration": "tha-lay", "english": "sea"}
+          ]
+        },
+        {
+          "sentence_thai": "ท้องฟ้าสดใสมาก",
+          "sentence_transliteration": "Thong-faa sot-sai maak",
+          "sentence_english_full": "The sky is very bright.",
+          "word_by_word": [
+            {"thai": "ท้องฟ้า", "transliteration": "thong-faa", "english": "sky"},
+            {"thai": "สดใส", "transliteration": "sot-sai", "english": "bright/clear"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        },
+        {
+          "sentence_thai": "ทุกคนมีความสุข",
+          "sentence_transliteration": "Thuk-khon mee khwaam-suk",
+          "sentence_english_full": "Everyone is happy.",
+          "word_by_word": [
+            {"thai": "ทุกคน", "transliteration": "thuk-khon", "english": "everyone"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "ความสุข", "transliteration": "khwaam-suk", "english": "happiness"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "33445566-7788-9900-aabb-ccddeeff1122",
+      "title": {
+        "thai": "ลูกหมาตัวน้อย",
+        "transliteration": "Look-maa dtau noi",
+        "english": "The Little Puppy"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "ฉันมีลูกหมาหนึ่งตัว",
+          "sentence_transliteration": "Chan mee look-maa nueng dtau",
+          "sentence_english_full": "I have one puppy.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "มี", "transliteration": "mee", "english": "have"},
+            {"thai": "ลูกหมา", "transliteration": "look-maa", "english": "puppy"},
+            {"thai": "หนึ่ง", "transliteration": "nueng", "english": "one"},
+            {"thai": "ตัว", "transliteration": "dtau", "english": "classifier for animals"}
+          ]
+        },
+        {
+          "sentence_thai": "มันชื่อว่าโบโบ้",
+          "sentence_transliteration": "Man chue waa Bo-Bo",
+          "sentence_english_full": "Its name is Bobo.",
+          "word_by_word": [
+            {"thai": "มัน", "transliteration": "man", "english": "it"},
+            {"thai": "ชื่อว่า", "transliteration": "chue waa", "english": "named"},
+            {"thai": "โบโบ้", "transliteration": "Bo-Bo", "english": "Bobo"}
+          ]
+        },
+        {
+          "sentence_thai": "โบโบ้มีขนสีขาว",
+          "sentence_transliteration": "Bo-Bo mee khon see khaao",
+          "sentence_english_full": "Bobo has white fur.",
+          "word_by_word": [
+            {"thai": "โบโบ้", "transliteration": "Bo-Bo", "english": "Bobo"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "ขน", "transliteration": "khon", "english": "fur/hair"},
+            {"thai": "สีขาว", "transliteration": "see khaao", "english": "white"}
+          ]
+        },
+        {
+          "sentence_thai": "มันชอบวิ่งเล่น",
+          "sentence_transliteration": "Man chop wing-len",
+          "sentence_english_full": "It likes to run and play.",
+          "word_by_word": [
+            {"thai": "มัน", "transliteration": "man", "english": "it"},
+            {"thai": "ชอบ", "transliteration": "chop", "english": "like"},
+            {"thai": "วิ่งเล่น", "transliteration": "wing-len", "english": "run around/play"}
+          ]
+        },
+        {
+          "sentence_thai": "เราไปสวนสาธารณะ",
+          "sentence_transliteration": "Rao bpai suan-saa-thaa-ra-na",
+          "sentence_english_full": "We go to the park.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "ไป", "transliteration": "bpai", "english": "go"},
+            {"thai": "สวนสาธารณะ", "transliteration": "suan-saa-thaa-ra-na", "english": "public park"}
+          ]
+        },
+        {
+          "sentence_thai": "โบโบ้รักฉันมาก",
+          "sentence_transliteration": "Bo-Bo rak chan maak",
+          "sentence_english_full": "Bobo loves me very much.",
+          "word_by_word": [
+            {"thai": "โบโบ้", "transliteration": "Bo-Bo", "english": "Bobo"},
+            {"thai": "รัก", "transliteration": "rak", "english": "love"},
+            {"thai": "ฉัน", "transliteration": "chan", "english": "me"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "44556677-8899-00aa-bbcc-ddeeff112233",
+      "title": {
+        "thai": "อาหารเย็น",
+        "transliteration": "Aa-haan yen",
+        "english": "Dinner"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "ตอนนี้เวลาหกโมงเย็น",
+          "sentence_transliteration": "Dton-nee way-laa hok mohng yen",
+          "sentence_english_full": "Now it is 6 PM.",
+          "word_by_word": [
+            {"thai": "ตอนนี้", "transliteration": "dton-nee", "english": "now"},
+            {"thai": "เวลา", "transliteration": "way-laa", "english": "time"},
+            {"thai": "หกโมงเย็น", "transliteration": "hok mohng yen", "english": "6 PM"}
+          ]
+        },
+        {
+          "sentence_thai": "ครอบครัวกินข้าวเย็น",
+          "sentence_transliteration": "Khrop-khrua gin khaao yen",
+          "sentence_english_full": "The family eats dinner.",
+          "word_by_word": [
+            {"thai": "ครอบครัว", "transliteration": "khrop-khrua", "english": "family"},
+            {"thai": "กิน", "transliteration": "gin", "english": "eat"},
+            {"thai": "ข้าวเย็น", "transliteration": "khaao yen", "english": "dinner/evening rice"}
+          ]
+        },
+        {
+          "sentence_thai": "มีแกงเผ็ดและข้าวสวย",
+          "sentence_transliteration": "Mee gaeng-phed lae khaao-suay",
+          "sentence_english_full": "There is red curry and steamed rice.",
+          "word_by_word": [
+            {"thai": "มี", "transliteration": "mee", "english": "there is"},
+            {"thai": "แกงเผ็ด", "transliteration": "gaeng-phed", "english": "red curry/spicy curry"},
+            {"thai": "และ", "transliteration": "lae", "english": "and"},
+            {"thai": "ข้าวสวย", "transliteration": "khaao-suay", "english": "steamed rice"}
+          ]
+        },
+        {
+          "sentence_thai": "พ่อชอบกินเผ็ด",
+          "sentence_transliteration": "Phor chop gin phed",
+          "sentence_english_full": "Father likes to eat spicy.",
+          "word_by_word": [
+            {"thai": "พ่อ", "transliteration": "phor", "english": "father"},
+            {"thai": "ชอบ", "transliteration": "chop", "english": "like"},
+            {"thai": "กิน", "transliteration": "gin", "english": "eat"},
+            {"thai": "เผ็ด", "transliteration": "phed", "english": "spicy"}
+          ]
+        },
+        {
+          "sentence_thai": "กับข้าวอร่อยทุกอย่าง",
+          "sentence_transliteration": "Gap-khaao a-roy thuk-yaang",
+          "sentence_english_full": "All the food is delicious.",
+          "word_by_word": [
+            {"thai": "กับข้าว", "transliteration": "gap-khaao", "english": "food/dishes"},
+            {"thai": "อร่อย", "transliteration": "a-roy", "english": "delicious"},
+            {"thai": "ทุกอย่าง", "transliteration": "thuk-yaang", "english": "everything"}
+          ]
+        },
+        {
+          "sentence_thai": "เราคุยกันอย่างสนุกสนาน",
+          "sentence_transliteration": "Rao khuy-gan yaang sa-nook-sa-naan",
+          "sentence_english_full": "We talk together enjoyably.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "คุยกัน", "transliteration": "khuy-gan", "english": "talk together"},
+            {"thai": "อย่าง", "transliteration": "yaang", "english": "in a way/adverb marker"},
+            {"thai": "สนุกสนาน", "transliteration": "sa-nook-sa-naan", "english": "fun/enjoyable"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "55667788-9900-aabb-ccdd-eeff11223344",
+      "title": {
+        "thai": "ห้องสมุด",
+        "transliteration": "Horng sa-mut",
+        "english": "The Library"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "ห้องสมุดเงียบสงบ",
+          "sentence_transliteration": "Horng sa-mut ngiap-sa-ngop",
+          "sentence_english_full": "The library is quiet and peaceful.",
+          "word_by_word": [
+            {"thai": "ห้องสมุด", "transliteration": "horng sa-mut", "english": "library"},
+            {"thai": "เงียบสงบ", "transliteration": "ngiap-sa-ngop", "english": "quiet/peaceful"}
+          ]
+        },
+        {
+          "sentence_thai": "มีหนังสือมากมายที่นี่",
+          "sentence_transliteration": "Mee nang-sue maak-maai thee-nee",
+          "sentence_english_full": "There are many books here.",
+          "word_by_word": [
+            {"thai": "มี", "transliteration": "mee", "english": "there are"},
+            {"thai": "หนังสือ", "transliteration": "nang-sue", "english": "book"},
+            {"thai": "มากมาย", "transliteration": "maak-maai", "english": "many"},
+            {"thai": "ที่นี่", "transliteration": "thee-nee", "english": "here"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันหาหนังสือการ์ตูน",
+          "sentence_transliteration": "Chan haa nang-sue gaa-dtoon",
+          "sentence_english_full": "I look for a comic book.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "หา", "transliteration": "haa", "english": "look for/find"},
+            {"thai": "หนังสือการ์ตูน", "transliteration": "nang-sue gaa-dtoon", "english": "comic book"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันนั่งอ่านบนเก้าอี้",
+          "sentence_transliteration": "Chan nang aan bon gao-ee",
+          "sentence_english_full": "I sit reading on a chair.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "นั่ง", "transliteration": "nang", "english": "sit"},
+            {"thai": "อ่าน", "transliteration": "aan", "english": "read"},
+            {"thai": "บน", "transliteration": "bon", "english": "on"},
+            {"thai": "เก้าอี้", "transliteration": "gao-ee", "english": "chair"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันชอบเรียนรู้สิ่งใหม่",
+          "sentence_transliteration": "Chan chop rian-roo sing mai",
+          "sentence_english_full": "I like learning new things.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ชอบ", "transliteration": "chop", "english": "like"},
+            {"thai": "เรียนรู้", "transliteration": "rian-roo", "english": "learn"},
+            {"thai": "สิ่งใหม่", "transliteration": "sing mai", "english": "new things"}
+          ]
+        },
+        {
+          "sentence_thai": "การอ่านมีประโยชน์",
+          "sentence_transliteration": "Gaan aan mee bpra-yote",
+          "sentence_english_full": "Reading is useful.",
+          "word_by_word": [
+            {"thai": "การอ่าน", "transliteration": "gaan aan", "english": "reading"},
+            {"thai": "มี", "transliteration": "mee", "english": "has"},
+            {"thai": "ประโยชน์", "transliteration": "bpra-yote", "english": "benefit/usefulness"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "66778899-00aa-bbcc-ddee-ff1122334455",
+      "title": {
+        "thai": "วันเกิดของน้อง",
+        "transliteration": "Wan-gerd khong nong",
+        "english": "Sister's Birthday"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "วันนี้เป็นวันเกิดน้องสาว",
+          "sentence_transliteration": "Wan-nee bpen wan-gerd nong-saao",
+          "sentence_english_full": "Today is my younger sister's birthday.",
+          "word_by_word": [
+            {"thai": "วันนี้", "transliteration": "wan-nee", "english": "today"},
+            {"thai": "เป็น", "transliteration": "bpen", "english": "is"},
+            {"thai": "วันเกิด", "transliteration": "wan-gerd", "english": "birthday"},
+            {"thai": "น้องสาว", "transliteration": "nong-saao", "english": "younger sister"}
+          ]
+        },
+        {
+          "sentence_thai": "เธออายุเจ็ดขวบ",
+          "sentence_transliteration": "Ther aa-yu jed khuap",
+          "sentence_english_full": "She is seven years old.",
+          "word_by_word": [
+            {"thai": "เธอ", "transliteration": "ther", "english": "she"},
+            {"thai": "อายุ", "transliteration": "aa-yu", "english": "age"},
+            {"thai": "เจ็ด", "transliteration": "jed", "english": "seven"},
+            {"thai": "ขวบ", "transliteration": "khuap", "english": "years old (for children)"}
+          ]
+        },
+        {
+          "sentence_thai": "มีเค้กช็อกโกแลตก้อนโต",
+          "sentence_transliteration": "Mee cake chock-go-let gorn dtoh",
+          "sentence_english_full": "There is a big chocolate cake.",
+          "word_by_word": [
+            {"thai": "มี", "transliteration": "mee", "english": "there is"},
+            {"thai": "เค้กช็อกโกแลต", "transliteration": "cake chock-go-let", "english": "chocolate cake"},
+            {"thai": "ก้อน", "transliteration": "gorn", "english": "classifier for cake/lump"},
+            {"thai": "โต", "transliteration": "dtoh", "english": "big"}
+          ]
+        },
+        {
+          "sentence_thai": "เราจุดเทียนเจ็ดเล่ม",
+          "sentence_transliteration": "Rao jut thian jed lem",
+          "sentence_english_full": "We light seven candles.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "จุด", "transliteration": "jut", "english": "light (v)"},
+            {"thai": "เทียน", "transliteration": "thian", "english": "candle"},
+            {"thai": "เจ็ด", "transliteration": "jed", "english": "seven"},
+            {"thai": "เล่ม", "transliteration": "lem", "english": "classifier for candles"}
+          ]
+        },
+        {
+          "sentence_thai": "เราร้องเพลงด้วยกัน",
+          "sentence_transliteration": "Rao rohng pleng duay-gan",
+          "sentence_english_full": "We sing a song together.",
+          "word_by_word": [
+            {"thai": "เรา", "transliteration": "rao", "english": "we"},
+            {"thai": "ร้องเพลง", "transliteration": "rohng pleng", "english": "sing a song"},
+            {"thai": "ด้วยกัน", "transliteration": "duay-gan", "english": "together"}
+          ]
+        },
+        {
+          "sentence_thai": "น้องสาวดีใจมาก",
+          "sentence_transliteration": "Nong-saao dee-jai maak",
+          "sentence_english_full": "Little sister is very happy.",
+          "word_by_word": [
+            {"thai": "น้องสาว", "transliteration": "nong-saao", "english": "younger sister"},
+            {"thai": "ดีใจ", "transliteration": "dee-jai", "english": "happy/glad"},
+            {"thai": "มาก", "transliteration": "maak", "english": "very"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "77889900-aabb-ccdd-eeff-112233445566",
+      "title": {
+        "thai": "ปั่นจักรยาน",
+        "transliteration": "Bpan jak-gra-yaan",
+        "english": "Riding a Bicycle"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "ฉันมีจักรยานสีชมพู",
+          "sentence_transliteration": "Chan mee jak-gra-yaan see chom-phoo",
+          "sentence_english_full": "I have a pink bicycle.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "มี", "transliteration": "mee", "english": "have"},
+            {"thai": "จักรยาน", "transliteration": "jak-gra-yaan", "english": "bicycle"},
+            {"thai": "สีชมพู", "transliteration": "see chom-phoo", "english": "pink"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันชอบปั่นจักรยาน",
+          "sentence_transliteration": "Chan chop bpan jak-gra-yaan",
+          "sentence_english_full": "I like to ride a bicycle.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ชอบ", "transliteration": "chop", "english": "like"},
+            {"thai": "ปั่น", "transliteration": "bpan", "english": "spin/pedal/ride"},
+            {"thai": "จักรยาน", "transliteration": "jak-gra-yaan", "english": "bicycle"}
+          ]
+        },
+        {
+          "sentence_thai": "ลมอ่อนๆ พัดมา",
+          "sentence_transliteration": "Lom orn-orn phat maa",
+          "sentence_english_full": "A gentle breeze blows.",
+          "word_by_word": [
+            {"thai": "ลม", "transliteration": "lom", "english": "wind"},
+            {"thai": "อ่อนๆ", "transliteration": "orn-orn", "english": "gentle/light"},
+            {"thai": "พัด", "transliteration": "phat", "english": "blow"},
+            {"thai": "มา", "transliteration": "maa", "english": "come"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันไปที่สนามหญ้า",
+          "sentence_transliteration": "Chan bpai thee sa-naam yaa",
+          "sentence_english_full": "I go to the lawn/field.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ไป", "transliteration": "bpai", "english": "go"},
+            {"thai": "ที่", "transliteration": "thee", "english": "at/to"},
+            {"thai": "สนามหญ้า", "transliteration": "sa-naam yaa", "english": "lawn/grass field"}
+          ]
+        },
+        {
+          "sentence_thai": "ออกกำลังกายสนุกดี",
+          "sentence_transliteration": "Ork-gam-lang-gaay sa-nook dee",
+          "sentence_english_full": "Exercising is fun.",
+          "word_by_word": [
+            {"thai": "ออกกำลังกาย", "transliteration": "ork-gam-lang-gaay", "english": "exercise"},
+            {"thai": "สนุก", "transliteration": "sa-nook", "english": "fun"},
+            {"thai": "ดี", "transliteration": "dee", "english": "good"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันรู้สึกแข็งแรง",
+          "sentence_transliteration": "Chan roo-suek khaeng-raeng",
+          "sentence_english_full": "I feel strong.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "รู้สึก", "transliteration": "roo-suek", "english": "feel"},
+            {"thai": "แข็งแรง", "transliteration": "khaeng-raeng", "english": "strong/healthy"}
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "889900aa-bbcc-ddee-ff11-223344556677",
+      "title": {
+        "thai": "ก่อนนอน",
+        "transliteration": "Gorn norn",
+        "english": "Before Bed"
+      },
+      "story_content": [
+        {
+          "sentence_thai": "ตอนนี้มืดแล้ว",
+          "sentence_transliteration": "Dton-nee mued laew",
+          "sentence_english_full": "Now it is dark.",
+          "word_by_word": [
+            {"thai": "ตอนนี้", "transliteration": "dton-nee", "english": "now"},
+            {"thai": "มืด", "transliteration": "mued", "english": "dark"},
+            {"thai": "แล้ว", "transliteration": "laew", "english": "already"}
+          ]
+        },
+        {
+          "sentence_thai": "ได้เวลาเข้านอน",
+          "sentence_transliteration": "Dai way-laa khao norn",
+          "sentence_english_full": "It is time to go to bed.",
+          "word_by_word": [
+            {"thai": "ได้", "transliteration": "dai", "english": "got/get"},
+            {"thai": "เวลา", "transliteration": "way-laa", "english": "time"},
+            {"thai": "เข้านอน", "transliteration": "khao norn", "english": "go to bed"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันอาบน้ำสระผม",
+          "sentence_transliteration": "Chan aap-naam sa-phom",
+          "sentence_english_full": "I take a shower and wash my hair.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "อาบน้ำ", "transliteration": "aap-naam", "english": "take a shower"},
+            {"thai": "สระผม", "transliteration": "sa-phom", "english": "wash hair"}
+          ]
+        },
+        {
+          "sentence_thai": "ฉันห่มผ้าอุ่นๆ",
+          "sentence_transliteration": "Chan hom-phaa oon-oon",
+          "sentence_english_full": "I cover myself with a warm blanket.",
+          "word_by_word": [
+            {"thai": "ฉัน", "transliteration": "chan", "english": "I"},
+            {"thai": "ห่มผ้า", "transliteration": "hom-phaa", "english": "cover with blanket"},
+            {"thai": "อุ่นๆ", "transliteration": "oon-oon", "english": "warm"}
+          ]
+        },
+        {
+          "sentence_thai": "แม่เล่านิทานให้ฟัง",
+          "sentence_transliteration": "Mae lao ni-thaan hai fang",
+          "sentence_english_full": "Mother tells me a story.",
+          "word_by_word": [
+            {"thai": "แม่", "transliteration": "mae", "english": "mother"},
+            {"thai": "เล่า", "transliteration": "lao", "english": "tell"},
+            {"thai": "นิทาน", "transliteration": "ni-thaan", "english": "tale/story"},
+            {"thai": "ให้ฟัง", "transliteration": "hai fang", "english": "for (me) to listen"}
+          ]
+        },
+        {
+          "sentence_thai": "หลับฝันดีนะทุกคน",
+          "sentence_transliteration": "Lap fan-dee na thuk-khon",
+          "sentence_english_full": "Goodnight dreams to everyone.",
+          "word_by_word": [
+            {"thai": "หลับ", "transliteration": "lap", "english": "sleep"},
+            {"thai": "ฝันดี", "transliteration": "fan-dee", "english": "good dream"},
+            {"thai": "นะ", "transliteration": "na", "english": "particle (softener)"},
+            {"thai": "ทุกคน", "transliteration": "thuk-khon", "english": "everyone"}
+          ]
+        }
+      ]
+    }
   ]
 }
